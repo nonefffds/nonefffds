@@ -2,10 +2,6 @@
 
 more about me: [https://fds.srt.pub](https://fds.srt.pub)
 
-(PR) Support Album Stellaris by `Animalost`
-
-https://animalost.net/
-
 ### About me
 
 - Bachelor of Architecture @ `Henan University of Technology, Department of Architecture` (2020-2025)
@@ -16,19 +12,19 @@ https://animalost.net/
 
 https://mpam-lab.xyz
 
-- Co-founder / Project Manager @ Rhythm Game Hub [@fish-cave](https://github.com/fish-cave) `Shallow Rhythm Studio` (2024-2026)
+- Co-founder / Ex-Project Manager @ Rhythm Game Hub [@fish-cave](https://github.com/fish-cave) `Shallow Rhythm Studio` (2024-2026)
 
-https://fishcave.cn
-
-- Director of Photography / Technical Director / Screenwriter / Co-Producer @ `NGU Team` (2024-2026)
+- Producer Director @ `NGU Team` (2024-now)
 
 Works are on behalf of the MPAM Laboratory.
 
-https://ngu2nd.mpam-lab.xyz
+https://ngu2nd.mpam-lab.xyz & https://ngu3rd.mpam-lab.xyz
 
-https://ngu3rd.mpam-lab.xyz
+NGU GameOn! Video series: [https://mpam-lab.xyz/works/ngu-gameon](https://mpam-lab.xyz/works/ngu-gameon)
 
-- an ordinary office worker / graphic designer @ an e-commercial company, Tianjin, China (2025-2026)
+- an ordinary office worker / graphic designer @ an e-commerce company, Tianjin, China (2025-2026)
+
+- technical support @ a web-related company (2026-now)
 
 ### Something else
 
